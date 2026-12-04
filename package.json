@@ -5,7 +5,7 @@
   "dependencies": {
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "13.4.0",
-    "@testing-library/user-event": "14.6.13",
+    "@testing-library/user-event": "14.6.14",
     "@types/jest": "30.0.0",
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
@@ -47,6 +47,6 @@
   },
   "devDependencies": {
     "@fullhuman/postcss-purgecss": "^9.0.0",
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   }
 }
