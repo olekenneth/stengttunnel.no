@@ -38,10 +38,13 @@
 
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
     <title>Stengt tunnel</title>
+    <!-- One view per page load: the app rewrites the address, which would count twice. -->
+    <script defer src="https://umami.ablo.xyz/script.js" data-website-id="4548fdf4-b99d-4529-bd0e-e047d0fb1f42" data-domains="gammel.stengttunnel.no" data-exclude-search="true" data-auto-track="false" onload="window.umami&&umami.track()"></script>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
+    <p style="margin: 24px 0; text-align: center"><a href="https://stengttunnel.no/personvern">Personvern</a></p>
     <script defer src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8133897183984535"
             crossorigin="anonymous"></script>
   </body>
